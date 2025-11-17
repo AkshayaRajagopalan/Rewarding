@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  password_digest: MyString
+  email: test1@example.com
+  points_balance: 100
+
+low_points:
+  password_digest: MyString
+  email: test2@example.com
+  points_balance: 10

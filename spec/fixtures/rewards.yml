@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  name: Reward 1
+  description: MyString
+  string: MyString
+  points_required: 50
+  image_url:
+
+two:
+  name: MyString
+  description: MyString
+  string: MyString
+  points_required: 100
+  image_url:

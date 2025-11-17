@@ -1,0 +1,24 @@
+{
+  "name": "app",
+  "private": true,
+  "devDependencies": {
+    "esbuild": "^0.25.2",
+    "prettier": "3.5.3"
+  },
+  "scripts": {
+    "build": "esbuild app/javascript/*.* --bundle --sourcemap --format=esm --outdir=app/assets/builds --public-path=/assets"
+  },
+  "dependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@types/react-router-bootstrap": "^0.26.6",
+    "bootstrap": "^5.3.5",
+    "react": "^19.1.0",
+    "react-bootstrap": "^2.10.9",
+    "react-dom": "^19.1.0",
+    "react-router-bootstrap": "^0.26.3",
+    "react-router-dom": "^7.5.0",
+    "react-toastify": "^11.0.5",
+    "typescript": "^5.8.3"
+  }
+}
